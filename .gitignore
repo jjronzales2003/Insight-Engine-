@@ -11,6 +11,8 @@ flutter/.packages
 # Firebase service account (NEVER commit this)
 firebase-service-account.json
 **/firebase-service-account.json
+firebaseServiceAccountKey.json
+**/firebaseServiceAccountKey.json
 google-services.json
 
 # IDE
