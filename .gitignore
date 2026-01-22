@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+flutter/.pub-cache/
+flutter/.packages
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Firebase service account (NEVER commit this)
+firebase-service-account.json
+**/firebase-service-account.json
+google-services.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build outputs
+backend/dist/
+backend/build/
+mobile/build/
+mobile/.dart_tool/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Temporary files
+.tmp/
+tmp/
+temp/

@@ -1,0 +1,7 @@
+include: package:flutter_lints/flutter.yaml
+linter:
+  rules:
+    # Suppress common lint warnings that don't affect functionality
+    - avoid_print # We use print for debugging
+    - prefer_const_constructors # Performance optimization that's not critical
+    - prefer_const_literals_to_create_immutables # Same as above
